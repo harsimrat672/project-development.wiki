@@ -1,0 +1,2 @@
+This  project is done on visual studio code.This is a online food mobile application in which we can order food by using the application.
+This food restaurant has variety of thing as well as we customised it as per our wish. We can also change the ingredient and size  also add other side thing 
