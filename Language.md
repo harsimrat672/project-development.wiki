@@ -1,0 +1,1 @@
+The language used for making the application is javascript, HTML and CSS for making the design . All coding part done using Visual studio platform and to exceute the code we  need the terminal to execute.
